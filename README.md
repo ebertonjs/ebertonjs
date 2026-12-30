@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/capa.svg" width="100%" alt="Edinho, redes e automação. Uma fibra se abre em doze cores, uma para cada projeto.">
+  <img src="assets/capa.svg" width="100%" alt="Edinho, redes e automação. Uma fibra se abre em doze cores.">
 </p>
 
 ## Projetos
 
 O repositório do EdsDown é público. Os outros são privados.
 
-<img src="assets/netnoc.webp" width="100%" alt="NetNOC: mostradores com a latência de cada equipamento da rede">
+<img src="assets/shamash.webp" width="100%" alt="Shamash: mostradores com a latência de cada equipamento da rede">
 
 <img src="assets/prumo.webp" width="100%" alt="Prumo: mural de notas coloridas">
 
@@ -14,11 +14,13 @@ O repositório do EdsDown é público. Os outros são privados.
 
 <a href="https://github.com/ebertonjs/edsdown"><img src="assets/edsdown.webp" width="100%" alt="EdsDown: lista de downloads com progresso e velocidade"></a>
 
+<img src="assets/mapa-3d.webp" width="100%" alt="Mapa 3D: rua e praça de uma cidade recriada no Roblox Studio">
+
 ## Mais projetos
 
 <p>
-<img src="assets/painel-pon.webp" width="49%" alt="Painel PON">
-<img src="assets/rotas-noc.webp" width="49%" alt="Rotas NOC">
+<img src="assets/ariadne.webp" width="49%" alt="Ariadne">
+<img src="assets/sentinela.webp" width="49%" alt="Sentinela">
 <img src="assets/portal-pi.webp" width="49%" alt="Portal Pi">
 <img src="assets/ofertas.webp" width="49%" alt="Ofertas">
 <img src="assets/viral-cutter.webp" width="49%" alt="Viral Cutter">
