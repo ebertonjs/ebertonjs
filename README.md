@@ -1,24 +1,24 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.webp"><img src="assets/capa-claro.webp" width="100%" alt="Edinho. Ferramentas que dizem o que aconteceu."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.svg"><img src="assets/capa-claro.svg" width="100%" alt="Edinho. Meus projetos atuais"></picture>
 
 ## Apps Eds
 
-Seis ferramentas, uma marca. O EdsDown é público; as outras são privadas. Todas as telas usam dados fictícios.
+O EdsDown é público. Os outros são privados. Todas as telas usam dados fictícios.
 
-<a href="https://github.com/ebertonjs/edsdown"><img src="assets/edsdown.webp" width="100%" alt="EdsDown: gerenciador de downloads com até 32 conexões por arquivo. Ver no GitHub."></a>
+<a href="https://github.com/ebertonjs/edsdown"><img src="assets/edsdown.webp" width="100%" alt="EdsDown: gerenciador de downloads. Ver no GitHub."></a>
 
-<img src="assets/edsview.webp" width="100%" alt="EdsView: mostra o que está no ar e o que caiu.">
+<img src="assets/edsview.webp" width="100%" alt="EdsView">
 
-<img src="assets/edstrace.webp" width="100%" alt="EdsTrace: mostra onde a fibra rompeu.">
+<img src="assets/edstrace.webp" width="100%" alt="EdsTrace">
 
-<img src="assets/edssignal.webp" width="100%" alt="EdsSignal: o aviso chega no grupo.">
+<img src="assets/edssignal.webp" width="100%" alt="EdsSignal">
 
-<img src="assets/edsnote.webp" width="100%" alt="EdsNote: notas, agenda e tarefas em um mural.">
+<img src="assets/edsnote.webp" width="100%" alt="EdsNote">
 
-<img src="assets/edstools.webp" width="100%" alt="EdsTools: extensão do Chrome que deixa os alertas prontos para copiar.">
+<img src="assets/edstools.webp" width="100%" alt="EdsTools">
 
 ## Outros projetos
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-3d-escuro.webp"><img src="assets/mapa-3d-claro.webp" width="100%" alt="Mapa 3D: rua e praça de uma cidade recriada no Roblox Studio"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-3d-escuro.webp"><img src="assets/mapa-3d-claro.webp" width="100%" alt="Mapa 3D"></picture>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/portal-pi-escuro.webp"><img src="assets/portal-pi-claro.webp" width="49%" alt="Portal"></picture>
