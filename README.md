@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.webp"><img src="assets/capa-claro.webp" width="100%" alt="Edinho. Ferramentas que dizem o que aconteceu."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.webp"><img src="assets/capa-claro.webp" width="100%" alt="Edinho. Projetos e Ferramentas."></picture>
 
 ## Apps Eds
 
